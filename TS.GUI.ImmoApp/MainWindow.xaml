@@ -38,9 +38,10 @@
             </ListView.View>
         </ListView>
         <Button x:Name="ButtonClickNewImmo" Content="Neu" HorizontalAlignment="Left" Margin="225,235,0,0" VerticalAlignment="Top" Width="75" Click="ButtonClickNewImmo_Click"/>
-        <Button x:Name="ButtonClickClear" Content="Leeren" HorizontalAlignment="Left" Margin="225,348,0,0" VerticalAlignment="Top" Width="75" Click="ButtonClickClear_Click"/>
         <Button x:Name="ButtonClickSave" Content="Speichern" HorizontalAlignment="Left" Margin="225,270,0,0" VerticalAlignment="Top" Width="75" Click="ButtonClickSave_Click"/>
+        <Button x:Name="ButtonClickClear" Content="Leeren" HorizontalAlignment="Left" Margin="225,348,0,0" VerticalAlignment="Top" Width="75" Click="ButtonClickClear_Click"/>
         <Button x:Name="ButtonClickLoad" Content="Laden" HorizontalAlignment="Left" Margin="225,305,0,0" VerticalAlignment="Top" Width="75" Click="ButtonClickLoad_Click"/>
+        <ComboBox x:Name="ComboBoxArt" HorizontalAlignment="Left" Margin="11,235,0,0" VerticalAlignment="Top" Width="120" SelectionChanged="ComboBoxArt_SelectionChanged"/>
 
     </Grid>
 </Window>

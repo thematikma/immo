@@ -24,13 +24,27 @@ namespace TS.GUI.ImmoApp
     public partial class MainWindow : Window
     {
         ImmoList imList = new ImmoList();
+        SortedSet<string> filterArt = new SortedSet<string>();
         public MainWindow()
         {
             InitializeComponent();
+            RefreshComboBox();
             TextBoxArt.Focus(); // Cursor auf das erste Textfeld setzen
             ListViewImmo.ItemsSource = this.imList;
         }
 
+        void RefreshComboBox()
+        {
+            filterArt.Clear();
+            filterArt.Add("Alle");
+
+            foreach (var immo in imList)
+            {
+                filterArt.Add(immo.Art);
+            }
+            ComboBoxArt.ItemsSource = null;
+            ComboBoxArt.ItemsSource = this.filterArt;
+        }
         
         private void ButtonClickNewImmo_Click(object sender, RoutedEventArgs e)
         {
@@ -178,6 +192,34 @@ namespace TS.GUI.ImmoApp
             }
 
             ListViewImmo.Items.Refresh();
+            RefreshComboBox();
+        }
+
+        private void ComboBoxArt_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (ComboBoxArt.SelectedItem != null)
+            {
+                var filterStr = ComboBoxArt.SelectedItem.ToString();
+
+                if (filterStr == "Alle")
+                {
+                    ListViewImmo.ItemsSource = this.imList;
+                }
+                else
+                {
+                    ImmoList filteredList = new ImmoList();
+                    foreach (var immo in imList)
+                    {
+                        if (filterStr == immo.Art)
+                        {
+                            filteredList.Add(immo);
+
+}
+                     }
+                    ListViewImmo.ItemsSource = filteredList;
+                }
+                ListViewImmo.Items.Refresh();
+            }
         }
     }
 }
