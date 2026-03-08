@@ -5,6 +5,10 @@ VisualStudioVersion = 15.0.36617.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TS.ImmoApp", "TS.ImmoApp\TS.ImmoApp.csproj", "{C35E5E85-A992-482A-B5CD-6906C10006ED}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TS.Lib.ImmoApp", "TS.Lib.ImmoApp\TS.Lib.ImmoApp.csproj", "{0CCEA3A8-2AAF-42AC-9D8B-10E0C564DB5B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TS.GUI.ImmoApp", "TS.GUI.ImmoApp\TS.GUI.ImmoApp.csproj", "{C995BFB5-5BF2-476A-A88C-49619661A2D1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{C35E5E85-A992-482A-B5CD-6906C10006ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C35E5E85-A992-482A-B5CD-6906C10006ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C35E5E85-A992-482A-B5CD-6906C10006ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CCEA3A8-2AAF-42AC-9D8B-10E0C564DB5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CCEA3A8-2AAF-42AC-9D8B-10E0C564DB5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CCEA3A8-2AAF-42AC-9D8B-10E0C564DB5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CCEA3A8-2AAF-42AC-9D8B-10E0C564DB5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C995BFB5-5BF2-476A-A88C-49619661A2D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C995BFB5-5BF2-476A-A88C-49619661A2D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C995BFB5-5BF2-476A-A88C-49619661A2D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C995BFB5-5BF2-476A-A88C-49619661A2D1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

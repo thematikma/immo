@@ -49,5 +49,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TS.Lib.ImmoApp\TS.Lib.ImmoApp.csproj">
+      <Project>{0ccea3a8-2aaf-42ac-9d8b-10e0c564db5b}</Project>
+      <Name>TS.Lib.ImmoApp</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
